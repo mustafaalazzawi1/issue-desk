@@ -90,6 +90,6 @@ The existing reports stay intact. [Owner maintenance instructions](docs/DEMO-OPE
 
 ## Implementation notes
 
-See [architecture and interview notes](docs/ARCHITECTURE.md), [API reference](docs/API.md), and [verification and limitations](docs/VERIFICATION.md).
+See [architecture and design decisions](docs/ARCHITECTURE.md), [API reference](docs/API.md), and [verification and limitations](docs/VERIFICATION.md).
 
 The interface uses system fonts and an original SVG icon. No external analytics, CDN fonts, or third-party scripts are loaded. Dependencies retain their own licenses. This source is provided for portfolio review; no additional open-source license has been selected yet.

@@ -1,4 +1,4 @@
-# Architecture and interview notes
+# Architecture and design decisions
 
 ## One application, one data store
 
@@ -14,7 +14,7 @@ Spring Boot serves both the static HTML/CSS/JavaScript and the JSON API. Same-or
 
 The database has users, issues, comments, and audit events. Foreign keys preserve relationships. Flyway owns schema changes. `JdbcTemplate` uses bound parameters; search wildcards are escaped so `%` and `_` are treated literally.
 
-## Decisions worth explaining
+## Design decisions
 
 **Authorization belongs on the server.** Each member query is scoped by the authenticated user's ID. A member requesting another member's issue receives the same 404 as a missing issue. Admin-only mutations are checked again in the service, even if a caller bypasses the UI. The client cannot choose an owner or grant a role.
 
@@ -32,4 +32,4 @@ The first release has no email, file attachments, registration, password reset, 
 
 ## Authorship
 
-Mustafa selected this independent project for his portfolio and directed its scope and review. The implementation and tests were developed with Codex assistance. When discussing it in interviews, explain the actual decisions and code you have reviewed; do not imply that unreviewed assisted work was written independently. Use the authorization and concurrency tests as concrete examples to learn and explain.
+Mustafa Al Azzawi defined the project scope and directed the review. The implementation and tests were developed with Codex assistance.
